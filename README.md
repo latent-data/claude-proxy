@@ -14,15 +14,29 @@ Claude Code >= 2.1.154 sends non-standard roles (`ctx`, `msg`) and `system`-role
 
 ## Usage
 
+### Run without installing (recommended)
+
+```bash
+uvx --from git+https://github.com/latent-data/claude-proxy claude-proxy
+```
+
+### Install as a persistent tool
+
+```bash
+uv tool install git+https://github.com/latent-data/claude-proxy
+claude-proxy
+```
+
+### Run from source
+
 ```bash
 uv sync
 python main.py
 ```
 
-By default the proxy listens on `:8001` and forwards to `http://localhost:8000`.
+### Options
 
 ```
-options:
   --host HOST          Listen host (default: 0.0.0.0)
   --port PORT          Listen port (default: 8001)
   --upstream UPSTREAM  Upstream vLLM base URL (default: http://localhost:8000)
