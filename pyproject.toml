@@ -14,5 +14,8 @@ dependencies = [
     "uvicorn[standard]>=0.30",
 ]
 
+[tool.hatch.build.targets.wheel]
+packages = ["main.py"]
+
 [project.scripts]
 claude-proxy = "main:main"
